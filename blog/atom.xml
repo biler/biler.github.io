@@ -20,7 +20,7 @@
             <name>Darwin Biler</name>
             <uri>https://darwinbiler.com</uri>
         </author>
-        <category label="biler" term="biler"/>
-        <category label="author" term="author"/>
+        <category label="Biler" term="Biler"/>
+        <category label="Author" term="Author"/>
     </entry>
 </feed>
